@@ -6,98 +6,402 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <meta
          name="description"
-         content="Peter Sambo is a web designer and developer in Abuja, sharing portfolio projects, services, and blog notes on design, tech, and creativity."
+         content="Peter Sambo is a web designer and developer in Abuja, sharing essays, portfolio projects, and notes on design, tech, and creativity."
       />
-      <title>Peter Sambo | Portfolio Blog</title>
-      <link rel="stylesheet" href="bootstrap/bootstrap.css" />
+      <title>Peter Sambo — Portfolio &amp; Blog</title>
+      <link
+         rel="icon"
+         type="image/svg+xml"
+         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23faf9f6'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%231a1917'%3EP%3C/text%3E%3Ccircle cx='46' cy='46' r='5' fill='%23a64324'/%3E%3C/svg%3E"
+      />
+      <link rel="preload" as="image" href="assets/photography2.jpeg" />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link
+         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap"
+         rel="stylesheet"
+      />
       <link rel="stylesheet" href="style.css" />
    </head>
 
    <body>
-      <!-- Background Ambient Glow Blobs -->
-      <div class="glow-blob blob-1"></div>
-      <div class="glow-blob blob-2"></div>
-      <div class="glow-blob blob-3"></div>
+      <a class="skip-link" href="#main-content">Skip to content</a>
 
-      <header class="site-header">
-         <nav class="navbar navbar-expand-lg">
-            <div class="container">
-               <a class="navbar-brand logo" href="#home" aria-label="Peter Sambo home">
-                  Sambo<span>Peter</span>
-               </a>
-               <button
-                  class="navbar-toggler"
-                  type="button"
-                  data-bs-toggle="collapse"
-                  data-bs-target="#mainNavigation"
-                  aria-controls="mainNavigation"
-                  aria-expanded="false"
-                  aria-label="Toggle navigation"
-                  id="menuToggler"
-               >
-                  <span class="navbar-toggler-icon"></span>
-               </button>
-               <div class="collapse navbar-collapse" id="mainNavigation">
-                  <ul class="navbar-nav ms-auto">
-                     <li><a class="nav-link" href="#about">About</a></li>
-                     <li><a class="nav-link" href="#resume">Resume</a></li>
-                     <li><a class="nav-link" href="#services">Services</a></li>
-                     <li><a class="nav-link" href="#skills">Skills</a></li>
-                     <li><a class="nav-link" href="#projects">Projects</a></li>
-                     <li><a class="nav-link" href="#blog">Blog</a></li>
-                     <li><a class="nav-link" href="#contact">Contact</a></li>
-                  </ul>
-               </div>
-            </div>
-         </nav>
+      <header class="site-header" id="siteHeader">
+         <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Peter Sambo home">
+               Peter Sambo<span class="brand-dot" aria-hidden="true">.</span>
+            </a>
+
+            <button
+               class="menu-toggle"
+               type="button"
+               id="menuToggler"
+               aria-controls="mainNavigation"
+               aria-expanded="false"
+               aria-label="Toggle navigation"
+            >
+               <span class="menu-line"></span>
+               <span class="menu-line"></span>
+            </button>
+
+            <nav class="site-nav" id="mainNavigation" aria-label="Primary navigation">
+               <ul class="nav-list">
+                  <li><a class="nav-link" href="#blog">Writing</a></li>
+                  <li><a class="nav-link" href="#projects">Projects</a></li>
+                  <li><a class="nav-link" href="#about">About</a></li>
+                  <li><a class="nav-link" href="#resume">Experience</a></li>
+                  <li><a class="nav-link" href="#contact">Contact</a></li>
+               </ul>
+            </nav>
+         </div>
       </header>
 
-      <main id="home">
-         <!-- Hero Section -->
-         <section class="hero-section">
+      <main id="main-content">
+         <!-- Hero -->
+         <section class="hero" id="home">
+            <div class="container hero-grid">
+               <div class="hero-copy">
+                  <p class="eyebrow">Abuja, Nigeria · Web Design &amp; Writing</p>
+                  <h1>Building clean websites, useful brands, and digital stories.</h1>
+                  <p class="hero-lead">
+                     I’m Peter Sambo—a web designer, developer, typist, photographer, and economics graduate. This is my quiet corner of the web for essays, lessons, and the projects I’m building.
+                  </p>
+                  <div class="hero-actions">
+                     <a class="btn btn-primary" href="#blog">Read the Blog</a>
+                     <a class="text-link" href="#projects">View Selected Work</a>
+                  </div>
+                  <dl class="hero-meta" aria-label="Portfolio highlights">
+                     <div>
+                        <dt>Experience</dt>
+                        <dd>3+ years in tech</dd>
+                     </div>
+                     <div>
+                        <dt>Projects</dt>
+                        <dd>12+ built</dd>
+                     </div>
+                     <div>
+                        <dt>Focus</dt>
+                        <dd>6 core services</dd>
+                     </div>
+                  </dl>
+               </div>
+
+               <figure class="hero-portrait">
+                  <div class="portrait-frame">
+                     <img
+                        src="assets/FB_IMG_16256087265612093-removebg-preview.png"
+                        alt="Portrait of Peter Sambo"
+                        width="499"
+                        height="499"
+                     />
+                  </div>
+               </figure>
+            </div>
+         </section>
+
+         <!-- Blog / Writing -->
+         <section class="section blog-section" id="blog">
             <div class="container">
-               <div class="hero-grid">
-                  <div class="hero-copy">
-                     <p class="eyebrow">Web designer & developer in Abuja</p>
-                     <h1>Building clean websites, useful brands, and digital stories.</h1>
-                     <p class="hero-text">
-                        I am Peter Sambo, a web designer, developer, typist, photographer, and economics graduate. This space is my portfolio blog for projects, lessons, and the work I am building next.
-                     </p>
-                     <div class="hero-actions">
-                        <a class="btn btn-accent" href="#projects">View Projects</a>
-                        <a class="btn btn-outline-light" href="#contact">Start a Conversation</a>
-                     </div>
-                     <div class="hero-stats" aria-label="Portfolio highlights">
-                        <span>
-                           <strong>3+</strong>
-                           Years Experience
-                        </span>
-                        <span>
-                           <strong>12+</strong>
-                           Projects Built
-                        </span>
-                        <span>
-                           <strong>6</strong>
-                           Core Services
-                        </span>
-                     </div>
-                  </div>
-                  <div class="hero-visual" aria-label="Portrait of Peter Sambo">
-                     <img src="assets/1651688434720-removebg-preview.png" alt="Peter Sambo" />
-                  </div>
+               <div class="section-header">
+                  <p class="eyebrow">Writing</p>
+                  <h2>Notes from design, code, and creative work.</h2>
+                  <p class="section-intro">
+                     Short, practical reflections on clarity, trust, and making work that holds up on screen.
+                  </p>
+               </div>
+
+               <div class="article-list">
+                  <article class="article-row">
+                     <button
+                        class="article-trigger"
+                        type="button"
+                        data-article="professional-site"
+                        aria-haspopup="dialog"
+                     >
+                        <div class="article-meta">
+                           <span class="article-category">Web Development</span>
+                           <span class="article-time">5 min read</span>
+                        </div>
+                        <div class="article-body">
+                           <h3>What makes a personal website feel professional?</h3>
+                           <p>
+                              Strong spacing, clear typography, useful sections, and a homepage that quickly explains who you are.
+                           </p>
+                        </div>
+                        <span class="article-cta" aria-hidden="true">Read →</span>
+                     </button>
+                  </article>
+
+                  <article class="article-row">
+                     <button
+                        class="article-trigger"
+                        type="button"
+                        data-article="design-trust"
+                        aria-haspopup="dialog"
+                     >
+                        <div class="article-meta">
+                           <span class="article-category">Branding</span>
+                           <span class="article-time">4 min read</span>
+                        </div>
+                        <div class="article-body">
+                           <h3>Design is trust before it is decoration.</h3>
+                           <p>
+                              The first screen of a site should help visitors understand your style, confidence, and offer.
+                           </p>
+                        </div>
+                        <span class="article-cta" aria-hidden="true">Read →</span>
+                     </button>
+                  </article>
+
+                  <article class="article-row">
+                     <button
+                        class="article-trigger"
+                        type="button"
+                        data-article="better-images"
+                        aria-haspopup="dialog"
+                     >
+                        <div class="article-meta">
+                           <span class="article-category">Photography</span>
+                           <span class="article-time">6 min read</span>
+                        </div>
+                        <div class="article-body">
+                           <h3>Why better images improve every portfolio.</h3>
+                           <p>
+                              Good visuals make your work feel real, memorable, and easier for clients to understand.
+                           </p>
+                        </div>
+                        <span class="article-cta" aria-hidden="true">Read →</span>
+                     </button>
+                  </article>
                </div>
             </div>
          </section>
 
-         <!-- About Section -->
-         <section class="section-block about-section" id="about">
+         <!-- Selected Projects -->
+         <section class="section section-tinted projects-section" id="projects">
             <div class="container">
-               <div class="section-heading">
-                  <p class="eyebrow">About me</p>
+               <div class="section-header section-header-row">
+                  <div>
+                     <p class="eyebrow">Selected Projects</p>
+                     <h2>Recent builds &amp; interface studies.</h2>
+                  </div>
+                  <a
+                     class="text-link"
+                     href="https://www.github.com/peter2great2"
+                     target="_blank"
+                     rel="noreferrer"
+                  >
+                     GitHub Profile
+                  </a>
+               </div>
+
+               <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+                  <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+                  <button class="filter-btn" type="button" data-filter="landing" role="tab" aria-selected="false">Landing Pages</button>
+                  <button class="filter-btn" type="button" data-filter="ecommerce" role="tab" aria-selected="false">Ecommerce</button>
+                  <button class="filter-btn" type="button" data-filter="clone" role="tab" aria-selected="false">Clones</button>
+                  <button class="filter-btn" type="button" data-filter="ui-game" role="tab" aria-selected="false">UI &amp; Games</button>
+               </div>
+
+               <div class="projects-grid">
+                  <article class="project-card" data-category="landing">
+                     <a
+                        class="project-media project-media-contain project-media-manage"
+                        href="https://github.com/peter2great2"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="View Manage Product Site on GitHub"
+                     >
+                        <img
+                           src="assets/manage landing page 1.png"
+                           alt="Manage landing page project"
+                        />
+                     </a>
+                     <div class="project-content">
+                        <div class="project-meta">
+                           <span class="project-category">Landing Page</span>
+                           <a
+                              class="project-link"
+                              href="https://github.com/peter2great2"
+                              target="_blank"
+                              rel="noreferrer"
+                           >
+                              Code ↗
+                           </a>
+                        </div>
+                        <h3>Manage Product Site</h3>
+                        <p>A responsive marketing page focused on clean layout, visual rhythm, and clear calls to action.</p>
+                     </div>
+                  </article>
+
+                  <article class="project-card" data-category="ecommerce">
+                     <a
+                        class="project-media project-media-contain project-media-sneakers"
+                        href="https://github.com/peter2great2"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="View Sneakers Store on GitHub"
+                     >
+                        <img
+                           src="assets/sneekers.png"
+                           alt="Sneakers ecommerce project"
+                        />
+                     </a>
+                     <div class="project-content">
+                        <div class="project-meta">
+                           <span class="project-category">Ecommerce</span>
+                           <a
+                              class="project-link"
+                              href="https://github.com/peter2great2"
+                              target="_blank"
+                              rel="noreferrer"
+                           >
+                              Code ↗
+                           </a>
+                        </div>
+                        <h3>Sneakers Store</h3>
+                        <p>Product-focused layout with bold imagery and straightforward shopping flow styling.</p>
+                     </div>
+                  </article>
+
+                  <article class="project-card" data-category="landing">
+                     <a
+                        class="project-media project-media-contain project-media-vr"
+                        href="https://github.com/peter2great2"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="View VR Website on GitHub"
+                     >
+                        <img
+                           src="assets/vr.png"
+                           alt="VR website project"
+                        />
+                     </a>
+                     <div class="project-content">
+                        <div class="project-meta">
+                           <span class="project-category">Web Design</span>
+                           <a
+                              class="project-link"
+                              href="https://github.com/peter2great2"
+                              target="_blank"
+                              rel="noreferrer"
+                           >
+                              Code ↗
+                           </a>
+                        </div>
+                        <h3>VR Website</h3>
+                        <p>A modern interface concept for virtual reality content and interactive experiences.</p>
+                     </div>
+                  </article>
+
+                  <article class="project-card" data-category="ui-game">
+                     <a
+                        class="project-media project-media-contain"
+                        href="https://github.com/peter2great2"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="View Ludo Board on GitHub"
+                     >
+                        <img
+                           src="assets/ludo.png"
+                           alt="Ludo game project"
+                        />
+                     </a>
+                     <div class="project-content">
+                        <div class="project-meta">
+                           <span class="project-category">Game UI</span>
+                           <a
+                              class="project-link"
+                              href="https://github.com/peter2great2"
+                              target="_blank"
+                              rel="noreferrer"
+                           >
+                              Code ↗
+                           </a>
+                        </div>
+                        <h3>Ludo Board</h3>
+                        <p>A colorful board game interface built as a front-end layout practice project.</p>
+                     </div>
+                  </article>
+
+                  <article class="project-card" data-category="clone">
+                     <a
+                        class="project-media project-media-clone project-media-twitter"
+                        href="https://github.com/peter2great2"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="View Social Feed on GitHub"
+                     >
+                        <span class="clone-viewport">
+                           <img
+                              src="assets/my twitter clone.PNG"
+                              alt="Twitter clone project"
+                           />
+                        </span>
+                     </a>
+                     <div class="project-content">
+                        <div class="project-meta">
+                           <span class="project-category">Clone</span>
+                           <a
+                              class="project-link"
+                              href="https://github.com/peter2great2"
+                              target="_blank"
+                              rel="noreferrer"
+                           >
+                              Code ↗
+                           </a>
+                        </div>
+                        <h3>Social Feed</h3>
+                        <p>A Twitter-inspired interface study exploring feeds, cards, and responsive spacing.</p>
+                     </div>
+                  </article>
+
+                  <article class="project-card" data-category="clone">
+                     <a
+                        class="project-media project-media-clone project-media-netflix"
+                        href="https://github.com/peter2great2"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="View Movie UI on GitHub"
+                     >
+                        <span class="clone-viewport">
+                           <img
+                              src="assets/my netflix clone 3.PNG"
+                              alt="Netflix clone project"
+                           />
+                        </span>
+                     </a>
+                     <div class="project-content">
+                        <div class="project-meta">
+                           <span class="project-category">Clone</span>
+                           <a
+                              class="project-link"
+                              href="https://github.com/peter2great2"
+                              target="_blank"
+                              rel="noreferrer"
+                           >
+                              Code ↗
+                           </a>
+                        </div>
+                        <h3>Movie UI</h3>
+                        <p>A media browsing interface built around large artwork and dark-mode entertainment styling.</p>
+                     </div>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <!-- About & Services -->
+         <section class="section about-section" id="about">
+            <div class="container">
+               <div class="section-header">
+                  <p class="eyebrow">About</p>
                   <h2>Design-minded, practical, and always learning.</h2>
                </div>
+
                <div class="about-grid">
-                  <div class="about-content">
+                  <div class="about-prose">
                      <p>
                         With over three years of experience in tech, I combine a creative eye with a working knowledge of web development. I care about simple layouts, responsive interfaces, and sites that help people trust the brand behind them.
                      </p>
@@ -105,526 +409,269 @@
                         I have worked with the ICT unit of the University of Abuja, Mega Brain Computer Institute, and D-Eagles Eye Computer Institute. Outside tech, I enjoy football, music, photography, and learning how economics shapes everyday decisions.
                      </p>
                   </div>
-                  <dl class="profile-list">
-                     <div><dt>Name</dt><dd>Peter Sambo</dd></div>
-                     <div><dt>Location</dt><dd>Area F, Nyanya FCT, Abuja</dd></div>
-                     <div><dt>Email</dt><dd><a href="mailto:Peter2great2@gmail.com">Peter2great2@gmail.com</a></dd></div>
-                     <div><dt>Phone</dt><dd><a href="tel:+2349137165829">+234 913 716 5829</a></dd></div>
-                     <div><dt>Study</dt><dd>BSc. Economics, Univ. of Abuja</dd></div>
+
+                  <dl class="details-list">
+                     <div>
+                        <dt>Name</dt>
+                        <dd>Peter Sambo</dd>
+                     </div>
+                     <div>
+                        <dt>Location</dt>
+                        <dd>Area F, Nyanya FCT, Abuja</dd>
+                     </div>
+                     <div>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:Peter2great2@gmail.com">Peter2great2@gmail.com</a></dd>
+                     </div>
+                     <div>
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+2349137165829">+234 913 716 5829</a></dd>
+                     </div>
+                     <div>
+                        <dt>Education</dt>
+                        <dd>BSc. Economics, Univ. of Abuja</dd>
+                     </div>
                   </dl>
                </div>
-            </div>
-         </section>
 
-         <!-- Resume Section -->
-         <section class="section-block timeline-section" id="resume">
-            <div class="container">
-               <div class="section-heading">
-                  <p class="eyebrow">Resume</p>
-                  <h2>Experience across web, ICT support, and document work.</h2>
-               </div>
-               <div class="timeline">
-                  <div class="timeline-item">
-                     <div class="timeline-dot"></div>
-                     <div class="timeline-content">
-                        <div class="timeline-header">
-                           <img src="assets/uniabuja.jpg" alt="University of Abuja" class="timeline-logo" />
-                           <div class="timeline-meta">
-                              <span class="timeline-date">2018 - 2021</span>
-                              <h3>Computer Lab Operator</h3>
-                              <h4 class="timeline-org">University of Abuja</h4>
-                           </div>
-                        </div>
-                        <p>Supported the ICT center at the University of Abuja and helped students use computer lab resources effectively.</p>
-                     </div>
-                  </div>
-                  <div class="timeline-item">
-                     <div class="timeline-dot"></div>
-                     <div class="timeline-content">
-                        <div class="timeline-header">
-                           <img src="assets/brain.jpg" alt="Mega Brain Computer Institute" class="timeline-logo" />
-                           <div class="timeline-meta">
-                              <span class="timeline-date">2021 - 2022</span>
-                              <h3>Web Designer</h3>
-                              <h4 class="timeline-org">Mega Brain Computer Institute</h4>
-                           </div>
-                        </div>
-                        <p>Designed websites and supported learners at Mega Brain Computer Institute in Jos, Plateau State.</p>
-                     </div>
-                  </div>
-                  <div class="timeline-item">
-                     <div class="timeline-dot"></div>
-                     <div class="timeline-content">
-                        <div class="timeline-header">
-                           <img src="assets/uniabuja.jpg" alt="Document typing at University of Abuja" class="timeline-logo" />
-                           <div class="timeline-meta">
-                              <span class="timeline-date">2018 - 2021</span>
-                              <h3>Typist</h3>
-                              <h4 class="timeline-org">University of Abuja</h4>
-                           </div>
-                        </div>
-                        <p>Prepared documents and supported administrative work in the ICT section of the university.</p>
-                     </div>
-                  </div>
-                  <div class="timeline-item">
-                     <div class="timeline-dot"></div>
-                     <div class="timeline-content">
-                        <div class="timeline-header">
-                           <img src="assets/eagle.jpg" alt="D-Eagles Eye Computer Institute" class="timeline-logo" />
-                           <div class="timeline-meta">
-                              <span class="timeline-date">2022 - 2023</span>
-                              <h3>Web Developer</h3>
-                              <h4 class="timeline-org">D-Eagles Eye Computer Institute</h4>
-                           </div>
-                        </div>
-                        <p>Built and improved web experiences for D-Eagles Eye Computer Institute in Gombe State, Nigeria.</p>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section>
-
-         <!-- Services Section -->
-         <section class="section-block services-section" id="services">
-            <div class="container">
-               <div class="section-heading">
-                  <p class="eyebrow">Services</p>
-                  <h2>Digital work for people who need clarity and polish.</h2>
-               </div>
-               <div class="service-grid">
-                  <article class="service-card">
-                     <div class="service-bg" style="background-image: url('assets/devops-mobile-app-development.jpg')"></div>
-                     <div class="service-content">
-                        <div class="service-icon" aria-hidden="true">
-                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                           </svg>
-                        </div>
+               <div class="services-block" id="services">
+                  <p class="eyebrow services-eyebrow">What I Do</p>
+                  <div class="services-grid">
+                     <article class="service-item">
+                        <span class="service-num">01</span>
                         <h3>Web Design</h3>
-                        <p class="service-desc">Clean, responsive layouts and modern designs tailored for your target audience.</p>
-                     </div>
-                  </article>
-                  <article class="service-card">
-                     <div class="service-bg" style="background-image: url('assets/web development 2.png')"></div>
-                     <div class="service-content">
-                        <div class="service-icon" aria-hidden="true">
-                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-                           </svg>
-                        </div>
+                        <p>Clean, responsive layouts tailored to your audience and goals.</p>
+                     </article>
+                     <article class="service-item">
+                        <span class="service-num">02</span>
                         <h3>App Development</h3>
-                        <p class="service-desc">Robust dynamic web applications with interactive client-side and backend integrations.</p>
-                     </div>
-                  </article>
-                  <article class="service-card">
-                     <div class="service-bg" style="background-image: url('assets/branding2.jpg')"></div>
-                     <div class="service-content">
-                        <div class="service-icon" aria-hidden="true">
-                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2zm1-5l2.223-2.223a1.8 1.8 0 012.546 0L14 15m-1-1l1.223-1.223a1.8 1.8 0 012.546 0L19 15M9 7h1v1H9V7z" />
-                           </svg>
-                        </div>
+                        <p>Interactive web applications with solid front-end and backend structure.</p>
+                     </article>
+                     <article class="service-item">
+                        <span class="service-num">03</span>
                         <h3>Branding</h3>
-                        <p class="service-desc">Cohesive visual assets, logos, and identity suites that reflect trust and premium quality.</p>
-                     </div>
-                  </article>
-                  <article class="service-card">
-                     <div class="service-bg" style="background-image: url('assets/photography2.jpeg')"></div>
-                     <div class="service-content">
-                        <div class="service-icon" aria-hidden="true">
-                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9zm12 4a3 3 0 11-6 0 3 3 0 016 0z" />
-                           </svg>
-                        </div>
+                        <p>Cohesive visual assets, logos, and identities built for lasting trust.</p>
+                     </article>
+                     <article class="service-item">
+                        <span class="service-num">04</span>
                         <h3>Photography</h3>
-                        <p class="service-desc">Professional product, architectural, and corporate imaging that enhances brand visuals.</p>
-                     </div>
-                  </article>
-                  <article class="service-card">
-                     <div class="service-bg" style="background-image: url('assets/Word.jpg')"></div>
-                     <div class="service-content">
-                        <div class="service-icon" aria-hidden="true">
-                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                           </svg>
-                        </div>
+                        <p>Product, architectural, and portrait imagery that strengthens your story.</p>
+                     </article>
+                     <article class="service-item">
+                        <span class="service-num">05</span>
                         <h3>Typing</h3>
-                        <p class="service-desc">High-speed, error-free transcription, document design, and formatting support.</p>
-                     </div>
-                  </article>
-                  <article class="service-card">
-                     <div class="service-bg" style="background-image: url('assets/economist_2.png')"></div>
-                     <div class="service-content">
-                        <div class="service-icon" aria-hidden="true">
-                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                           </svg>
-                        </div>
+                        <p>Fast, accurate transcription, document design, and formatting support.</p>
+                     </article>
+                     <article class="service-item">
+                        <span class="service-num">06</span>
                         <h3>Economics Notes</h3>
-                        <p class="service-desc">Analytical summaries, study guides, and content analyzing market-shaping economic decisions.</p>
-                     </div>
-                  </article>
-               </div>
-            </div>
-         </section>
-
-         <!-- Skills Section -->
-         <section class="section-block skills-section" id="skills">
-            <div class="container">
-               <div class="section-heading">
-                  <p class="eyebrow">Skills</p>
-                  <h2>Tools I use to move ideas from concept to screen.</h2>
-               </div>
-               <div class="skills-grid">
-                  <div class="skill">
-                     <div class="skill-info">
-                        <span class="skill-name">HTML & CSS</span>
-                        <span class="skill-percentage" data-target="97">0%</span>
-                     </div>
-                     <div class="progress-bar-wrapper">
-                        <div class="progress-bar-fill" data-percent="97"></div>
-                     </div>
-                  </div>
-                  <div class="skill">
-                     <div class="skill-info">
-                        <span class="skill-name">JavaScript</span>
-                        <span class="skill-percentage" data-target="80">0%</span>
-                     </div>
-                     <div class="progress-bar-wrapper">
-                        <div class="progress-bar-fill" data-percent="80"></div>
-                     </div>
-                  </div>
-                  <div class="skill">
-                     <div class="skill-info">
-                        <span class="skill-name">React JS</span>
-                        <span class="skill-percentage" data-target="70">0%</span>
-                     </div>
-                     <div class="progress-bar-wrapper">
-                        <div class="progress-bar-fill" data-percent="70"></div>
-                     </div>
-                  </div>
-                  <div class="skill">
-                     <div class="skill-info">
-                        <span class="skill-name">Express JS</span>
-                        <span class="skill-percentage" data-target="85">0%</span>
-                     </div>
-                     <div class="progress-bar-wrapper">
-                        <div class="progress-bar-fill" data-percent="85"></div>
-                     </div>
-                  </div>
-                  <div class="skill">
-                     <div class="skill-info">
-                        <span class="skill-name">Bootstrap</span>
-                        <span class="skill-percentage" data-target="92">0%</span>
-                     </div>
-                     <div class="progress-bar-wrapper">
-                        <div class="progress-bar-fill" data-percent="92"></div>
-                     </div>
-                  </div>
-                  <div class="skill">
-                     <div class="skill-info">
-                        <span class="skill-name">MongoDB</span>
-                        <span class="skill-percentage" data-target="60">0%</span>
-                     </div>
-                     <div class="progress-bar-wrapper">
-                        <div class="progress-bar-fill" data-percent="60"></div>
-                     </div>
+                        <p>Clear summaries, study guides, and writing on everyday economic decisions.</p>
+                     </article>
                   </div>
                </div>
             </div>
          </section>
 
-         <!-- Selected Projects Section -->
-         <section class="section-block projects-section" id="projects">
+         <!-- Experience & Skills -->
+         <section class="section section-tinted resume-section" id="resume">
             <div class="container">
-               <div class="section-heading section-heading-row">
-                  <div>
-                     <p class="eyebrow">Selected projects</p>
-                     <h2>Recent builds & experiments.</h2>
-                  </div>
-                  <a class="text-link" href="https://www.github.com/peter2great2" target="_blank" rel="noreferrer">See GitHub</a>
-               </div>
-               
-               <!-- Project Category Filters -->
-               <div class="project-filters">
-                  <button class="filter-btn active" data-filter="all">All Work</button>
-                  <button class="filter-btn" data-filter="landing">Landing Pages</button>
-                  <button class="filter-btn" data-filter="ecommerce">Ecommerce</button>
-                  <button class="filter-btn" data-filter="clone">Clones</button>
-                  <button class="filter-btn" data-filter="ui-game">UI & Games</button>
-               </div>
+               <div class="resume-layout">
+                  <div class="resume-column">
+                     <div class="section-header">
+                        <p class="eyebrow">Experience</p>
+                        <h2>Web, ICT support, and document work.</h2>
+                     </div>
 
-               <div class="projects-grid">
-                  <article class="project-card featured" data-category="landing">
-                     <div class="project-img-wrapper">
-                        <img src="assets/manage landing page 1.png" alt="Manage landing page project" />
-                        <div class="project-overlay">
-                           <div class="project-overlay-links">
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="GitHub Repository">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                 </svg>
-                              </a>
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Live Demo">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                                 </svg>
-                              </a>
+                     <ol class="ledger-list">
+                        <li class="ledger-item">
+                           <span class="ledger-date">2022 — 2023</span>
+                           <div class="ledger-content">
+                              <h3>Web Developer</h3>
+                              <p class="ledger-org">D-Eagles Eye Computer Institute · Gombe State</p>
+                              <p>Built and improved web experiences for D-Eagles Eye Computer Institute in Gombe State, Nigeria.</p>
                            </div>
-                        </div>
-                     </div>
-                     <div class="project-info">
-                        <span class="project-category">Landing Page</span>
-                        <h3>Manage Product Site</h3>
-                        <p>A responsive marketing page focused on clean layout, visual rhythm, and clear calls to action.</p>
-                     </div>
-                  </article>
-                  
-                  <article class="project-card" data-category="ecommerce">
-                     <div class="project-img-wrapper">
-                        <img src="assets/sneekers.png" alt="Sneakers ecommerce project" />
-                        <div class="project-overlay">
-                           <div class="project-overlay-links">
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="GitHub Repository">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                 </svg>
-                              </a>
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Live Demo">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                                 </svg>
-                              </a>
+                        </li>
+                        <li class="ledger-item">
+                           <span class="ledger-date">2021 — 2022</span>
+                           <div class="ledger-content">
+                              <h3>Web Designer</h3>
+                              <p class="ledger-org">Mega Brain Computer Institute · Jos, Plateau State</p>
+                              <p>Designed websites and supported learners at Mega Brain Computer Institute.</p>
                            </div>
-                        </div>
-                     </div>
-                     <div class="project-info">
-                        <span class="project-category">Ecommerce</span>
-                        <h3>Sneakers Store</h3>
-                        <p>Product-focused layout with bold imagery and shopping flow styling.</p>
-                     </div>
-                  </article>
-                  
-                  <article class="project-card" data-category="landing">
-                     <div class="project-img-wrapper">
-                        <img src="assets/vr.png" alt="VR website project" />
-                        <div class="project-overlay">
-                           <div class="project-overlay-links">
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="GitHub Repository">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                 </svg>
-                              </a>
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Live Demo">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                                 </svg>
-                              </a>
+                        </li>
+                        <li class="ledger-item">
+                           <span class="ledger-date">2018 — 2021</span>
+                           <div class="ledger-content">
+                              <h3>Computer Lab Operator</h3>
+                              <p class="ledger-org">University of Abuja · ICT Center</p>
+                              <p>Supported the ICT center and helped students use computer lab resources effectively.</p>
                            </div>
-                        </div>
-                     </div>
-                     <div class="project-info">
-                        <span class="project-category">Web Design</span>
-                        <h3>VR Website</h3>
-                        <p>A modern interface concept for virtual reality content and experiences.</p>
-                     </div>
-                  </article>
-                  
-                  <article class="project-card" data-category="ui-game">
-                     <div class="project-img-wrapper">
-                        <img src="assets/ludo.png" alt="Ludo game project" />
-                        <div class="project-overlay">
-                           <div class="project-overlay-links">
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="GitHub Repository">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                 </svg>
-                              </a>
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Live Demo">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                                 </svg>
-                              </a>
+                        </li>
+                        <li class="ledger-item">
+                           <span class="ledger-date">2018 — 2021</span>
+                           <div class="ledger-content">
+                              <h3>Typist</h3>
+                              <p class="ledger-org">University of Abuja · ICT Section</p>
+                              <p>Prepared documents and supported day-to-day administrative work in the ICT section.</p>
                            </div>
-                        </div>
-                     </div>
-                     <div class="project-info">
-                        <span class="project-category">Game UI</span>
-                        <h3>Ludo Board</h3>
-                        <p>A colorful board game interface built as a front-end practice project.</p>
-                     </div>
-                  </article>
-                  
-                  <article class="project-card" data-category="clone">
-                     <div class="project-img-wrapper">
-                        <img src="assets/my twitter clone.PNG" alt="Twitter clone project" />
-                        <div class="project-overlay">
-                           <div class="project-overlay-links">
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="GitHub Repository">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                 </svg>
-                              </a>
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Live Demo">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                                 </svg>
-                              </a>
+                        </li>
+                     </ol>
+                  </div>
+
+                  <div class="skills-column" id="skills">
+                     <p class="eyebrow">Skills &amp; Tools</p>
+                     <p class="skills-note">
+                        Tools I rely on to take ideas from first draft to published screen.
+                     </p>
+                     <ul class="skills-list">
+                        <li class="skill-row">
+                           <div class="skill-label">
+                              <span>HTML &amp; CSS</span>
+                              <span class="skill-value" data-target="97">97%</span>
                            </div>
-                        </div>
-                     </div>
-                     <div class="project-info">
-                        <span class="project-category">Clone</span>
-                        <h3>Social Feed</h3>
-                        <p>A Twitter-inspired interface study for feeds, cards, and responsive spacing.</p>
-                     </div>
-                  </article>
-                  
-                  <article class="project-card" data-category="clone">
-                     <div class="project-img-wrapper">
-                        <img src="assets/my netflix clone 3.PNG" alt="Netflix clone project" />
-                        <div class="project-overlay">
-                           <div class="project-overlay-links">
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="GitHub Repository">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                 </svg>
-                              </a>
-                              <a href="https://github.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Live Demo">
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                                 </svg>
-                              </a>
+                           <div class="skill-track" aria-hidden="true">
+                              <div class="skill-fill" data-percent="97"></div>
                            </div>
-                        </div>
-                     </div>
-                     <div class="project-info">
-                        <span class="project-category">Clone</span>
-                        <h3>Movie UI</h3>
-                        <p>A media browsing interface with large imagery and entertainment styling.</p>
-                     </div>
-                  </article>
+                        </li>
+                        <li class="skill-row">
+                           <div class="skill-label">
+                              <span>Bootstrap</span>
+                              <span class="skill-value" data-target="92">92%</span>
+                           </div>
+                           <div class="skill-track" aria-hidden="true">
+                              <div class="skill-fill" data-percent="92"></div>
+                           </div>
+                        </li>
+                        <li class="skill-row">
+                           <div class="skill-label">
+                              <span>Express JS</span>
+                              <span class="skill-value" data-target="85">85%</span>
+                           </div>
+                           <div class="skill-track" aria-hidden="true">
+                              <div class="skill-fill" data-percent="85"></div>
+                           </div>
+                        </li>
+                        <li class="skill-row">
+                           <div class="skill-label">
+                              <span>JavaScript</span>
+                              <span class="skill-value" data-target="80">80%</span>
+                           </div>
+                           <div class="skill-track" aria-hidden="true">
+                              <div class="skill-fill" data-percent="80"></div>
+                           </div>
+                        </li>
+                        <li class="skill-row">
+                           <div class="skill-label">
+                              <span>React JS</span>
+                              <span class="skill-value" data-target="70">70%</span>
+                           </div>
+                           <div class="skill-track" aria-hidden="true">
+                              <div class="skill-fill" data-percent="70"></div>
+                           </div>
+                        </li>
+                        <li class="skill-row">
+                           <div class="skill-label">
+                              <span>MongoDB</span>
+                              <span class="skill-value" data-target="60">60%</span>
+                           </div>
+                           <div class="skill-track" aria-hidden="true">
+                              <div class="skill-fill" data-percent="60"></div>
+                           </div>
+                        </li>
+                     </ul>
+                  </div>
                </div>
             </div>
          </section>
 
-         <!-- Blog Section -->
-         <section class="section-block blog-section" id="blog">
-            <div class="container">
-               <div class="section-heading">
-                  <p class="eyebrow">Blog</p>
-                  <h2>Notes from design, code, & creative work.</h2>
-               </div>
-               <div class="blog-grid">
-                  <article class="blog-card">
-                     <div class="blog-img-wrapper">
-                        <img src="assets/web development 2.png" alt="Web development workspace" />
-                     </div>
-                     <div class="blog-content">
-                        <div class="blog-meta">
-                           <span>Web Development</span>
-                           <span>5 Min Read</span>
-                        </div>
-                        <h3>What makes a personal website feel professional?</h3>
-                        <p>Strong spacing, clear typography, useful sections, and a homepage that quickly explains who you are.</p>
-                     </div>
-                  </article>
-                  <article class="blog-card">
-                     <div class="blog-img-wrapper">
-                        <img src="assets/branding2.jpg" alt="Branding materials" />
-                     </div>
-                     <div class="blog-content">
-                        <div class="blog-meta">
-                           <span>Branding</span>
-                           <span>4 Min Read</span>
-                        </div>
-                        <h3>Design is trust before it is decoration.</h3>
-                        <p>The first screen of a site should help visitors understand your style, confidence, and offer.</p>
-                     </div>
-                  </article>
-                  <article class="blog-card">
-                     <div class="blog-img-wrapper">
-                        <img src="assets/photography2.jpeg" alt="Camera and photography setup" />
-                     </div>
-                     <div class="blog-content">
-                        <div class="blog-meta">
-                           <span>Photography</span>
-                           <span>6 Min Read</span>
-                        </div>
-                        <h3>Why better images improve every portfolio.</h3>
-                        <p>Good visuals make your work feel real, memorable, and easier for clients to understand.</p>
-                     </div>
-                  </article>
-               </div>
-            </div>
-         </section>
-
-         <!-- Contact Section -->
-         <section class="section-block contact-section" id="contact">
-            <div class="container">
-               <div class="contact-grid">
-                  <div class="contact-info">
-                     <p class="eyebrow">Contact</p>
-                     <h2>Have a website, project, or idea in mind?</h2>
-                     <p>Send a message and I will get back to you. You can also reach me directly by email, phone, or social media.</p>
-                     <div class="contact-links">
-                        <a href="mailto:Peter2great2@gmail.com" class="contact-link-item">
-                           <span class="contact-link-icon" aria-hidden="true">
-                              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                              </svg>
-                           </span>
-                           Peter2great2@gmail.com
-                        </a>
-                        <a href="tel:+2349137165829" class="contact-link-item">
-                           <span class="contact-link-icon" aria-hidden="true">
-                              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                              </svg>
-                           </span>
-                           +234 913 716 5829
-                        </a>
-                     </div>
+         <!-- Contact -->
+         <section class="section contact-section" id="contact">
+            <div class="container contact-grid">
+               <div class="contact-copy">
+                  <p class="eyebrow">Contact</p>
+                  <h2>Have a website, project, or idea in mind?</h2>
+                  <p>
+                     Send a note and I’ll get back to you. You can also reach me directly by email, phone, or any of the social links below.
+                  </p>
+                  <div class="contact-direct">
+                     <a href="mailto:Peter2great2@gmail.com">
+                        <span class="direct-label">Email</span>
+                        <span class="direct-value">Peter2great2@gmail.com</span>
+                     </a>
+                     <a href="tel:+2349137165829">
+                        <span class="direct-label">Phone</span>
+                        <span class="direct-value">+234 913 716 5829</span>
+                     </a>
                   </div>
-                  <form class="contact-form" id="contactForm">
-                     <div class="form-group">
-                        <span>Name</span>
-                        <input type="text" class="form-control" placeholder="Your name" required id="contactName" />
-                     </div>
-                     <div class="form-group">
-                        <span>Email</span>
-                        <input type="email" class="form-control" placeholder="you@example.com" required id="contactEmail" />
-                     </div>
-                     <div class="form-group">
-                        <span>Message</span>
-                        <textarea class="form-control" rows="5" placeholder="Tell me about your project" required id="contactMessage"></textarea>
-                     </div>
-                     <button type="submit" class="btn btn-accent">Send Message</button>
-                     <div id="formFeedback" style="display:none; text-align:center; font-weight:700; color:var(--accent-teal); margin-top: 1rem;"></div>
-                  </form>
                </div>
+
+               <form class="contact-form" id="contactForm">
+                  <div class="field">
+                     <label for="contactName">Name</label>
+                     <input type="text" id="contactName" name="name" placeholder="Your name" required />
+                  </div>
+                  <div class="field">
+                     <label for="contactEmail">Email</label>
+                     <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+                  </div>
+                  <div class="field">
+                     <label for="contactMessage">Message</label>
+                     <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                  <p class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></p>
+               </form>
             </div>
          </section>
       </main>
 
-      <!-- Footer Section -->
+      <!-- Footer -->
       <footer class="site-footer">
-         <div class="container">
-            <div class="social-links">
-               <a href="http://www.facebook.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Facebook"><img src="assets/icon-facebook.svg" alt="" /></a>
-               <a href="http://www.twitter.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Twitter"><img src="assets/icon-twitter.svg" alt="" /></a>
-               <a href="http://www.instagram.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Instagram"><img src="assets/icon-instagram.svg" alt="" /></a>
-               <a href="http://www.pinterest.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Pinterest"><img src="assets/icon-pinterest.svg" alt="" /></a>
+         <div class="container footer-inner">
+            <div class="footer-left">
+               <span class="footer-brand">Peter Sambo</span>
+               <small>&copy; <span id="year_copy"></span>. All rights reserved.</small>
             </div>
-            <div class="footer-meta">
-               <a href="#home">Back to top</a>
-               <span id="time" style="font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 0.85rem;"></span>
-               <small>Peter Sambo &copy; <span id="year_copy"></span>. All Rights Reserved</small>
+
+            <div class="social-links" aria-label="Social links">
+               <a href="https://www.facebook.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Facebook">
+                  <img src="assets/icon-facebook.svg" alt="" width="16" height="16" />
+               </a>
+               <a href="https://www.twitter.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Twitter">
+                  <img src="assets/icon-twitter.svg" alt="" width="16" height="16" />
+               </a>
+               <a href="https://www.instagram.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Instagram">
+                  <img src="assets/icon-instagram.svg" alt="" width="16" height="16" />
+               </a>
+               <a href="https://www.pinterest.com/peter2great2" target="_blank" rel="noreferrer" aria-label="Pinterest">
+                  <img src="assets/icon-pinterest.svg" alt="" width="16" height="16" />
+               </a>
+            </div>
+
+            <div class="footer-right">
+               <span class="footer-clock" id="time" aria-label="Local time in Abuja"></span>
+               <a class="back-top" href="#home">Top ↑</a>
             </div>
          </div>
       </footer>
 
-      <script src="bootstrap/bootstrap.js"></script>
+      <!-- Editorial Article Reader Dialog -->
+      <dialog class="article-dialog" id="articleDialog" aria-labelledby="dialogTitle">
+         <div class="dialog-inner">
+            <div class="dialog-bar">
+               <span class="dialog-meta" id="dialogMeta"></span>
+               <button class="dialog-close" type="button" id="dialogClose" aria-label="Close article">
+                  Close ×
+               </button>
+            </div>
+            <h2 id="dialogTitle"></h2>
+            <figure class="dialog-figure" id="dialogFigure" hidden>
+               <img id="dialogImage" src="" alt="" />
+            </figure>
+            <div class="dialog-prose" id="dialogBody"></div>
+         </div>
+      </dialog>
+
       <script src="script.js"></script>
    </body>
 </html>
